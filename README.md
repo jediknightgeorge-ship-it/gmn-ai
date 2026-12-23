@@ -7,8 +7,9 @@ can talk to it. Everything runs on your own PC; nothing leaves it unless you tur
 
 > **Interface language:** English (default). Switch to **Español** or **中文** in Appearance → Language (restart to apply).
 
-![Models page (day)](docs/modelos_dia.png)
-![Models page (night)](docs/modelos_noche.png)
+![Llama.cpp Control Center v11 — dashboard en vivo](docs/cc1.png)
+![Llama.cpp Control Center v11 — catálogo de opciones](docs/cc2.png)
+![Gestor MoE — modelos GGUF](docs/cc3.png)
 
 ## Download
 
