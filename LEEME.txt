@@ -82,6 +82,19 @@ Funciones principales
 - Temas de color (incluye modo Día ☀️ / Noche 🌙 con combinación
   automática de colores) y apariencia personalizable.
 
+Llama.cpp Control Center v11 (desde v1.1.14)
+----------------------------------------------
+Además del panel principal, el release incluye un segundo programa
+independiente: LlamaControlCenterV11.exe — un centro de control de un
+solo archivo para tus binarios de llama.cpp (llama-server, llama-cli,
+llama-completion). Detecta hardware real (CPU/RAM/GPU con nvidia-smi y
+APIs Win32), parsea el catálogo del motor, ajusta opciones/flags,
+gestiona trabajos del servidor, estima qué cabe en tu VRAM/RAM y muestra
+un panel oscuro/claro. Sin dependencias externas. Fuente:
+releases/v1.1.14/gmn_ai_llama_v11.py. Si no hay datos escaneados entra
+en modo DEMO etiquetado. Datos en ~/.llama_control_center. Prueba con
+--selftest (exit 0 = instalación sana).
+
 Seguridad
 ---------
 - El servidor local no tiene clave de acceso por defecto: cualquier

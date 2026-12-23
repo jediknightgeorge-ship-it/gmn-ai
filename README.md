@@ -21,6 +21,17 @@ GPUs, or the *CPU* build if you have no GPU — and point the app to it once (Tu
 
 **Requirements:** Windows 10/11 64-bit · GGUF models (the app can download them from Hugging Face) · a GPU is recommended but not required.
 
+## Llama.cpp Control Center v11 — companion app
+
+From **v1.1.14** the release also ships **LlamaControlCenterV11.exe** — a second, independent app: a single-file
+compiled control center for your llama.cpp binaries (`llama-server`, `llama-cli`, `llama-completion`).
+It does not replace GMN AI; it manages the engine side: hardware detection (CPU/RAM/GPU via `nvidia-smi` and Win32
+APIs), engine discovery and catalog parsing, option/flag tuning, server jobs, VRAM/RAM fitting estimates and a
+dark/light HTML dashboard. Source: `releases/v1.1.14/gmn_ai_llama_v11.py` (stdlib-only Python, Windows-first, no
+third-party dependencies). It reads real data from your disk; if nothing has been scanned it falls back to a
+labeled DEMO mode. Data directory: `~/.llama_control_center`. Verify a build with `--selftest`
+(the `.exe` exits 0 on a healthy install).
+
 > Windows SmartScreen / antivirus may warn about the `.exe` because it is not code-signed. That is a false positive
 > for a freshly built unsigned app; the full source code is in this repository.
 
@@ -141,6 +152,9 @@ Source files:
 | `interfaz_agentes.spec` | PyInstaller build recipe |
 
 ## Changelog
+
+### v1.1.14 — 2026-12-23
+- **New app: Llama.cpp Control Center v11** — single-file compiled exe (`LlamaControlCenterV11.exe`, ~11 MB) plus its single-file Python source `gmn_ai_llama_v11.py` (~3 700 lines, stdlib only). Companion control panel for llama.cpp engines: hardware monitoring (CPU/RAM/GPU, PCIe bandwidth estimates), engine catalog & flag options, server jobs, draft/speculative decoding options (`--spec-draft-p-min`, `--spec-draft-p-split`, `--spec-draft-n-min`), KV-cache quantization guidance, VRAM fitting estimates and a dark/light dashboard. Falls back to a labeled DEMO mode when no data is on disk. Ships in `releases/v1.1.14/`.
 
 ### v1.1.13 — 2026-10-17
 - **New model profile**: Qwen3.8-Flash-Next 125B-A6B (MoE) — experts in RAM via `--cpu-moe`; includes `-ot per_layer_token_embd=CPU` to offload the 51B embedding table; requires ≥64 GB system RAM.
