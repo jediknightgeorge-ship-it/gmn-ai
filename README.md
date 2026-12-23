@@ -13,8 +13,9 @@ can talk to it. Everything runs on your own PC; nothing leaves it unless you tur
 
 ## Download
 
-Get **`gmn-ai-v1.1.13.zip`** from the [Releases page](https://github.com/jediknightgeorge-ship-it/gmn-ai/releases/latest),
-unzip it anywhere and run `interfaz_agentes.exe`. No installer, no Python needed.
+Get **`gmn-ai-v1.1.13.zip`** from the [Releases page](https://github.com/jediknightgeorge-ship-it/gmn-ai/releases/latest)
+(the latest release, **v1.1.14**, also ships **`LlamaControlCenterV11.exe`** — the Control Center v11 companion app).
+Unzip the app anywhere and run `interfaz_agentes.exe`. No installer, no Python needed.
 
 You also need **your own `llama-server.exe`** (the app does not bundle llama.cpp). Download the build that matches
 your hardware from <https://github.com/ggml-org/llama.cpp/releases> — *CUDA* for NVIDIA GPUs, *Vulkan* for AMD/Intel
