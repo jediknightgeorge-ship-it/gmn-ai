@@ -504,6 +504,7 @@
         <span class="chip">MoE CPU offload</span>
         <span class="chip">Decodificacion especulativa</span>
         <span class="chip">Monitor GPU/RAM en vivo</span>
+        <span class="chip">Control Center v11 (v1.1.14)</span>
       </div>
     </div>
 
@@ -568,6 +569,35 @@
 
   <section class="bloque">
     <div class="titulo-seccion">
+      <h2>Llama.cpp Control Center v11</h2>
+      <div class="sub">Engine-side companion, shipped from v1.1.14 as LlamaControlCenterV11.exe.</div>
+    </div>
+    <div class="grid-funciones">
+      <div class="tarjeta">
+        <span class="tag">Hardware</span>
+        <h3>Real hardware monitor</h3>
+        <p>CPU/RAM/GPU read live from your machine — nvidia-smi plus Win32 APIs, PCIe bandwidth estimates. Not fake numbers: real disk and system data.</p>
+      </div>
+      <div class="tarjeta">
+        <span class="tag">Engine</span>
+        <h3>Engine catalog &amp; flag tuning</h3>
+        <p>Discovers llama-server, llama-cli and llama-completion, parses their catalog and lets you tune options and flags — draft/speculative decoding (--spec-draft-p-min…), KV-cache quantization guidance, VRAM fitting estimates.</p>
+      </div>
+      <div class="tarjeta">
+        <span class="tag">GUI</span>
+        <h3>Browser-based dashboard</h3>
+        <p>Different GUI: the app serves a local HTML dashboard (dark/light) through an embedded server and opens it in your browser — no native panel, no extra window. Same single-file Python source, stdlib only.</p>
+      </div>
+      <div class="tarjeta">
+        <span class="tag">Jobs</span>
+        <h3>Server jobs &amp; DEMO fallback</h3>
+        <p>Launch and manage server jobs. If nothing has been scanned yet it falls back to a labeled DEMO mode, so the interface always loads. Data lives in ~/.llama_control_center. Verify any build with --selftest (exit 0 = healthy).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque">
+    <div class="titulo-seccion">
       <h2>Works with the tools you already use</h2>
       <div class="sub">OpenAI-compatible API — any client that speaks it just works.</div>
     </div>
@@ -613,7 +643,7 @@
       </div>
       <div class="fila">
         <div class="k">Version</div>
-        <div class="v">1.1.13 <span class="dim">— 2026-10-17</span></div>
+        <div class="v">1.1.13 <span class="dim">— 2026-10-17 · Control Center v11 ships in v1.1.14</span></div>
       </div>
     </div>
   </section>
